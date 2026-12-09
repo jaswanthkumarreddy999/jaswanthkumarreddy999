@@ -4,11 +4,11 @@ Full-stack developer who enjoys building practical web apps – from real-time c
 
 ### 🛠️ Tech stack
 
-**Languages:** JavaScript · TypeScript · Python · Java · SQL
-**Frontend:** React · Next.js · Vite · Tailwind CSS
-**Backend:** Node.js · Express · Socket.IO · REST APIs · JWT auth
-**Databases:** PostgreSQL · MongoDB
-**Tools:** Git · GitHub Actions · Docker · Google OR-Tools · Power BI
+- **Languages:** JavaScript · TypeScript · Python · Java · SQL
+- **Frontend:** React · Next.js · Vite · Tailwind CSS
+- **Backend:** Node.js · Express · Socket.IO · REST APIs · JWT auth
+- **Databases:** PostgreSQL · MongoDB
+- **Tools:** Git · GitHub Actions · Docker · Google OR-Tools · Power BI
 
 ### 🚀 Featured projects
 
