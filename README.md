@@ -15,9 +15,9 @@ Full-stack developer who enjoys building practical web apps – from real-time c
 | Project | What it does | Stack |
 |---|---|---|
 | [MusicJam](https://github.com/jaswanthkumarreddy999/musicjam) | Real-time listening rooms – upload audio or video, share a 6-digit room code and play, pause and seek in sync with friends | Node.js, Express, Socket.IO, FFmpeg |
-| [Code Visualizer](https://github.com/jaswanthkumarreddy999/codeVisualizor) | Step-through code execution visualizer for TypeScript, Python, Java, C and C++ | Next.js, TypeScript, Monaco Editor |
+| [Code Visualizer](https://github.com/jaswanthkumarreddy999/codeVisualizor) | Step-through code execution visualizer for TypeScript, Python, Java, C and C++ · [Live demo](https://codevisualizor.onrender.com) | Next.js, TypeScript, Monaco Editor |
 | [OrderFlow Sentinel](https://github.com/jaswanthkumarreddy999/OrderFlowSentinel) | Order-flow reliability monitoring and safe recovery with a simulator and dashboard (Jatayu Season 6, Team Power House) | Python, Docker, GitHub Actions |
-| [EduHack Tech](https://github.com/jaswanthkumarreddy999/EduHackTech) | Learn-to-compete platform: courses, team building and hackathons | React, Express, MongoDB |
+| [EduHack Tech](https://github.com/jaswanthkumarreddy999/EduHackTech) | Learn-to-compete platform: courses, team building and hackathons · [Live demo](https://edu-hack-tech.vercel.app) | React, Express, MongoDB |
 | [Automated Timetable Hub](https://github.com/jaswanthkumarreddy999/time_table-main) | Conflict-free college timetables generated with constraint solving (GDG on Campus TechSprint) | Python, Google OR-Tools |
 | [Pixel Literacy Quest](https://github.com/jaswanthkumarreddy999/pixel-literacy-quest) | Turn-based strategy game that teaches financial literacy to 11–13 year olds | Python |
 
