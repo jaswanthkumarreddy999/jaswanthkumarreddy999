@@ -20,7 +20,3 @@ Full-stack developer who enjoys building practical web apps – from real-time c
 | [EduHack Tech](https://github.com/jaswanthkumarreddy999/EduHackTech) | Learn-to-compete platform: courses, team building and hackathons · [Live demo](https://edu-hack-tech.vercel.app) | React, Express, MongoDB |
 | [Automated Timetable Hub](https://github.com/jaswanthkumarreddy999/time_table-main) | Conflict-free college timetables generated with constraint solving (GDG on Campus TechSprint) | Python, Google OR-Tools |
 | [Pixel Literacy Quest](https://github.com/jaswanthkumarreddy999/pixel-literacy-quest) | Turn-based strategy game that teaches financial literacy to 11–13 year olds | Python |
-
-### 📈 GitHub stats
-
-![Jaswanth's GitHub stats](https://github-readme-stats.vercel.app/api?username=jaswanthkumarreddy999&show_icons=true&hide_border=true&count_private=true)
